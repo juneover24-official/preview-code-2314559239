@@ -1,7 +1,7 @@
 {
   "qq_number": "2314559239",
   "group_number": "678861346",
-  "updated_at": "2026-11-18T09:39:08+00:00",
+  "updated_at": "2026-12-03T17:36:55+00:00",
   "skins": [
     {
       "name": "☆甘い泪",
@@ -39,6 +39,12 @@
       "thumb": "我只是一只小熊猫-彩.bdi_py_26_light_thumb.png",
       "full": "我只是一只小熊猫-彩.bdi_py_26_light_thumb.png",
       "file_id": "abeb8716c9ba37efb09de6fbde809bd8"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "颜文字才最萌-无背景.bdi",
+      "thumb": "颜文字才最萌-无背景.bdi_py_26_light_thumb.png",
+      "full": "颜文字才最萌-无背景.bdi_py_26_light_thumb.png"
     }
   ]
 }
