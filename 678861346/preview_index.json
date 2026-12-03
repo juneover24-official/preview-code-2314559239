@@ -1,7 +1,7 @@
 {
   "qq_number": "2314559239",
   "group_number": "678861346",
-  "updated_at": "2026-12-03T17:37:01+00:00",
+  "updated_at": "2026-12-03T17:37:08+00:00",
   "skins": [
     {
       "name": "☆甘い泪",
@@ -51,6 +51,12 @@
       "file": "颜文字才最萌-彩底.bdi",
       "thumb": "颜文字才最萌-彩底.bdi_py_26_light_thumb.png",
       "full": "颜文字才最萌-彩底.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "泣的",
+      "file": "颜文字才最萌-融底.bdi",
+      "thumb": "颜文字才最萌-融底.bdi_py_26_light_thumb.png",
+      "full": "颜文字才最萌-融底.bdi_py_26_light_thumb.png"
     }
   ]
 }
