@@ -1,7 +1,7 @@
 {
   "qq_number": "2314559239",
   "group_number": "678861346",
-  "updated_at": "2026-12-19T19:32:42+00:00",
+  "updated_at": "2026-12-19T19:32:48+00:00",
   "skins": [
     {
       "name": "☆甘い泪",
@@ -63,6 +63,12 @@
       "file": "Catovo-彩底.bdi",
       "thumb": "Catovo-彩底.bdi_py_26_light_thumb.png",
       "full": "Catovo-彩底.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "Catovo-无背景.bdi",
+      "thumb": "Catovo-无背景.bdi_py_26_light_thumb.png",
+      "full": "Catovo-无背景.bdi_py_26_light_thumb.png"
     }
   ]
 }
